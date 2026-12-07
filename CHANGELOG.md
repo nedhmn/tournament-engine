@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.2.1](https://github.com/nedhmn/tournament-engine/compare/v0.2.0...v0.2.1) (2026-12-07)
+
+
+### Dependencies
+
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#71](https://github.com/nedhmn/tournament-engine/issues/71)) ([0ec992b](https://github.com/nedhmn/tournament-engine/commit/0ec992b8d7c4aa66d329c24a757bde2df1cebec4))
+* **deps:** update dependency @types/react to v19.3.3 ([#70](https://github.com/nedhmn/tournament-engine/issues/70)) ([c681680](https://github.com/nedhmn/tournament-engine/commit/c6816807c03969ee121e4a6be4b6d8654f457216))
+* **deps:** update dependency @vitejs/plugin-react to v6.3.0 ([#67](https://github.com/nedhmn/tournament-engine/issues/67)) ([27f1cc1](https://github.com/nedhmn/tournament-engine/commit/27f1cc1d93f38443296bd34d4a72851a55473b82))
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#72](https://github.com/nedhmn/tournament-engine/issues/72)) ([2dfb86e](https://github.com/nedhmn/tournament-engine/commit/2dfb86ea90fee6b98ce5e2e3ccb2d59567b08b35))
+* **deps:** update dependency tailwind-merge to v3.7.3 ([#73](https://github.com/nedhmn/tournament-engine/issues/73)) ([403b8bc](https://github.com/nedhmn/tournament-engine/commit/403b8bcf002dc7a4838c88135783c101e42795b4))
+* **deps:** update dependency turbo to v2.11.11 ([#66](https://github.com/nedhmn/tournament-engine/issues/66)) ([46ce96e](https://github.com/nedhmn/tournament-engine/commit/46ce96e56c0c251de807ff7f543fe8b413b8f5bf))
+* **deps:** update dependency turbo to v2.11.13 ([#69](https://github.com/nedhmn/tournament-engine/issues/69)) ([9774f06](https://github.com/nedhmn/tournament-engine/commit/9774f06566769adb33e9535bfb2e8b993f5511ed))
+* **deps:** update pnpm/action-setup action to v6.1.1 ([#64](https://github.com/nedhmn/tournament-engine/issues/64)) ([0d3e678](https://github.com/nedhmn/tournament-engine/commit/0d3e6789f2a2b446f34834dc7ebad656c5e8bbb8))
+
 ## [0.2.0](https://github.com/nedhmn/tournament-engine/compare/v0.1.1...v0.2.0) (2026-11-08)
 
 
